@@ -1,8 +1,15 @@
 import { Card } from "./ui/card";
 import { Button } from "./ui/button";
 import { Badge } from "./ui/badge";
-import { Github, ExternalLink, ShoppingCart, Briefcase } from "lucide-react";
+import {
+  Github,
+  ExternalLink,
+  ShoppingCart,
+  Briefcase,
+  BrainCircuit,
+} from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import aiStudyAssistantImage from "../../assets/ai-study-assistant.jpg";
 
 export function Projects() {
   const projects = [
@@ -51,6 +58,28 @@ export function Projects() {
       bgColor: "bg-blue-100",
       liveUrl: "https://place-archive-mini-project.vercel.app",
       codeUrl: "https://github.com/aswitha-06/PlaceArchive_MiniProject",
+    },
+    {
+      title: "AI Study Assistant",
+      description:
+        "An AI-powered learning companion that turns student prompts into personalized study plans, concise summaries, clear explanations, and practical learning support through an intuitive web experience.",
+      features: [
+        "Personalized study plan generation",
+        "AI-powered topic summaries",
+        "Clear concept explanations",
+        "Interactive learning assistance",
+        "Flask request processing",
+        "AI/LLM API integration",
+        "Responsive student-friendly interface",
+        "Relevant, on-demand study content",
+      ],
+      tech: ["Python", "Flask", "HTML", "CSS", "JavaScript", "AI/LLM API"],
+      image: aiStudyAssistantImage,
+      icon: BrainCircuit,
+      color: "text-violet-600",
+      bgColor: "bg-violet-100",
+      liveUrl: "https://ai-smart-study-assistant-iy99.onrender.com",
+      codeUrl: "https://github.com/aswitha-06/AI-Study-Assistant",
     },
   ];
 
