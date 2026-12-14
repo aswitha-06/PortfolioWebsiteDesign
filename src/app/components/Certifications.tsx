@@ -1,6 +1,6 @@
 import { Card } from "./ui/card";
 import { Badge } from "./ui/badge";
-import { Award, CheckCircle } from "lucide-react";
+import { Award, CheckCircle, ExternalLink } from "lucide-react";
 
 export function Certifications() {
   const certifications = [
@@ -11,6 +11,8 @@ export function Certifications() {
       description:
         "Comprehensive training in MongoDB, Express.js, React.js, and Node.js",
       skills: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],
+      credentialUrl:
+        "https://drive.google.com/file/d/1CacS0EMPP_jFiko44FPyRukBnAWn4Sjy/view?usp=sharing",
     },
     {
       title: "NPTEL – Introduction to Internet of Things",
@@ -19,6 +21,8 @@ export function Certifications() {
       description:
         "Foundational understanding of IoT concepts, protocols, and applications",
       skills: ["IoT Fundamentals", "Sensors", "Networking", "Cloud Integration"],
+      credentialUrl:
+        "https://drive.google.com/file/d/1gOt7gNh4tpcwNNBoECw6WxSXv5wKJPuz/view?usp=sharing",
     },
     {
       title: "Infosys Springboard - Java",
@@ -27,6 +31,18 @@ export function Certifications() {
       description:
         "Advanced Java programming concepts and industry best practices",
       skills: ["Java", "OOP", "Collections", "Exception Handling"],
+      credentialUrl:
+        "https://drive.google.com/file/d/17Y8MhKvWt-bVJK3prD1_pvTxu28S_vW1/view?usp=sharing",
+    },
+    {
+      title: "PIXEL 2K24 – TechStack",
+      issuer: "Jawaharlal Nehru Technological University Anantapur (JNTUA)",
+      date: "2024",
+      description:
+        "Participation certificate for presenting an overview of Augmented Reality and Virtual Reality at the TechStack event.",
+      skills: ["AR", "VR", "Technical Presentation", "Emerging Technology"],
+      credentialUrl:
+        "https://drive.google.com/file/d/17Y8MhKvWt-bVJK3prD1_pvTxu28S_vW1/view?usp=sharing",
     },
   ];
 
@@ -93,6 +109,17 @@ export function Certifications() {
                     ))}
                   </div>
                 </div>
+
+                <a
+                  href={cert.credentialUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB] transition-colors hover:text-blue-700 hover:underline"
+                  aria-label={`View ${cert.title} certificate`}
+                >
+                  View Certificate
+                  <ExternalLink className="h-4 w-4" />
+                </a>
               </div>
             </Card>
           ))}
