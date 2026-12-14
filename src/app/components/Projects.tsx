@@ -26,6 +26,8 @@ export function Projects() {
       icon: ShoppingCart,
       color: "text-green-600",
       bgColor: "bg-green-100",
+      liveUrl: "https://drive.google.com/drive/folders/1aPNZq3XTYkqjs7LDMlAGUioEPknUqCvz",
+      showCode: false,
     },
     {
       title: "PlaceArchive – Placement Management System",
@@ -47,6 +49,7 @@ export function Projects() {
       icon: Briefcase,
       color: "text-blue-600",
       bgColor: "bg-blue-100",
+      showCode: true,
     },
   ];
 
@@ -132,17 +135,24 @@ export function Projects() {
 
                   {/* Buttons */}
                   <div className="flex flex-wrap gap-3">
-                    <Button
-                      variant="outline"
-                      className="border-[#2563EB] text-[#2563EB] hover:bg-blue-50"
-                    >
-                      <Github className="mr-2 h-4 w-4" />
-                      View Code
-                    </Button>
-                    <Button className="bg-[#2563EB] hover:bg-blue-700">
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Live Demo
-                    </Button>
+                    {project.showCode && (
+                      <Button
+                        variant="outline"
+                        className="border-[#2563EB] text-[#2563EB] hover:bg-blue-50"
+                      >
+                        <Github className="mr-2 h-4 w-4" />
+                        View Code
+                      </Button>
+                    )}
+                    {project.liveUrl && (
+                      <Button
+                        className="bg-[#2563EB] hover:bg-blue-700"
+                        onClick={() => window.open(project.liveUrl, "_blank")}
+                      >
+                        <ExternalLink className="mr-2 h-4 w-4" />
+                        Live Demo
+                      </Button>
+                    )}
                   </div>
                 </div>
               </div>
