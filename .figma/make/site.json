@@ -1,0 +1,10 @@
+{
+  "description": "Showcases a professional, responsive portfolio for a B.Tech CSE student highlighting skills, projects, education, and contact info to attract recruiters.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

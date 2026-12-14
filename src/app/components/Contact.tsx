@@ -1,0 +1,187 @@
+import { Card } from "./ui/card";
+import { Button } from "./ui/button";
+import { Input } from "./ui/input";
+import { Textarea } from "./ui/textarea";
+import { Label } from "./ui/label";
+import { Mail, Phone, MapPin, Github, Linkedin, Send } from "lucide-react";
+
+export function Contact() {
+  const contactInfo = [
+    {
+      icon: Mail,
+      label: "Email",
+      value: "aswitha@example.com",
+      href: "mailto:aswitha@example.com",
+    },
+    {
+      icon: Phone,
+      label: "Phone",
+      value: "+91 XXXXX XXXXX",
+      href: "tel:+91XXXXXXXXXX",
+    },
+    {
+      icon: MapPin,
+      label: "Location",
+      value: "Your City, India",
+      href: null,
+    },
+    {
+      icon: Github,
+      label: "GitHub",
+      value: "@masineniaswitha",
+      href: "https://github.com",
+    },
+    {
+      icon: Linkedin,
+      label: "LinkedIn",
+      value: "Masineni Aswitha",
+      href: "https://linkedin.com",
+    },
+  ];
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    // Handle form submission
+    alert("Thank you for your message! I'll get back to you soon.");
+  };
+
+  return (
+    <section id="contact" className="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+            Get In Touch
+          </h2>
+          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+            I'm currently looking for software development opportunities. 
+            Let's connect and discuss how I can contribute to your team!
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-12">
+          {/* Contact Information */}
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                Contact Information
+              </h3>
+              <p className="text-gray-600 mb-8">
+                Feel free to reach out through any of these channels. 
+                I'm always open to discussing new projects, opportunities, 
+                or partnerships.
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              {contactInfo.map((info, index) => (
+                <Card
+                  key={index}
+                  className="p-4 hover:shadow-lg transition-all border-none bg-white shadow-md"
+                >
+                  {info.href ? (
+                    <a
+                      href={info.href}
+                      target={info.href.startsWith("http") ? "_blank" : undefined}
+                      rel={info.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                      className="flex items-center gap-4 group"
+                    >
+                      <div className="p-3 rounded-lg bg-blue-100 group-hover:bg-[#2563EB] transition-colors">
+                        <info.icon className="h-5 w-5 text-[#2563EB] group-hover:text-white transition-colors" />
+                      </div>
+                      <div>
+                        <p className="text-sm text-gray-600">{info.label}</p>
+                        <p className="font-medium text-gray-900 group-hover:text-[#2563EB] transition-colors">
+                          {info.value}
+                        </p>
+                      </div>
+                    </a>
+                  ) : (
+                    <div className="flex items-center gap-4">
+                      <div className="p-3 rounded-lg bg-blue-100">
+                        <info.icon className="h-5 w-5 text-[#2563EB]" />
+                      </div>
+                      <div>
+                        <p className="text-sm text-gray-600">{info.label}</p>
+                        <p className="font-medium text-gray-900">{info.value}</p>
+                      </div>
+                    </div>
+                  )}
+                </Card>
+              ))}
+            </div>
+
+            {/* Availability */}
+            <Card className="p-6 border-none bg-gradient-to-br from-[#2563EB] to-blue-700 text-white shadow-lg">
+              <h4 className="font-bold text-lg mb-2">Availability</h4>
+              <p className="text-blue-100">
+                Open to full-time opportunities, internships, and freelance projects. 
+                Available to start immediately.
+              </p>
+            </Card>
+          </div>
+
+          {/* Contact Form */}
+          <Card className="p-8 border-none bg-white shadow-lg">
+            <h3 className="text-2xl font-bold text-gray-900 mb-6">
+              Send a Message
+            </h3>
+            <form onSubmit={handleSubmit} className="space-y-6">
+              <div className="space-y-2">
+                <Label htmlFor="name">Your Name</Label>
+                <Input
+                  id="name"
+                  placeholder="Enter your name"
+                  required
+                  className="border-gray-300"
+                />
+              </div>
+
+              <div className="space-y-2">
+                <Label htmlFor="email">Email Address</Label>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder="your.email@example.com"
+                  required
+                  className="border-gray-300"
+                />
+              </div>
+
+              <div className="space-y-2">
+                <Label htmlFor="subject">Subject</Label>
+                <Input
+                  id="subject"
+                  placeholder="What is this regarding?"
+                  required
+                  className="border-gray-300"
+                />
+              </div>
+
+              <div className="space-y-2">
+                <Label htmlFor="message">Message</Label>
+                <Textarea
+                  id="message"
+                  placeholder="Tell me about your project or opportunity..."
+                  rows={6}
+                  required
+                  className="border-gray-300 resize-none"
+                />
+              </div>
+
+              <Button
+                type="submit"
+                className="w-full bg-[#2563EB] hover:bg-blue-700 h-12"
+                size="lg"
+              >
+                <Send className="mr-2 h-5 w-5" />
+                Send Message
+              </Button>
+            </form>
+          </Card>
+        </div>
+      </div>
+    </section>
+  );
+}
