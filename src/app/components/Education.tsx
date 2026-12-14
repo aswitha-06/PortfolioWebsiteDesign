@@ -4,8 +4,8 @@ import { GraduationCap, Award } from "lucide-react";
 export function Education() {
   const education = [
     {
-      degree: "B.Tech in Computer Science Engineering",
-      institution: "Your University Name",
+      degree: "Bachelor of Technology in Computer Science Engineering",
+      institution: "Srinivasa Ramanujan Institute of Technology Anantapur, Andhra Pradesh, India",
       duration: "2021 - 2025",
       grade: "CGPA: 8.94",
       icon: GraduationCap,
@@ -13,7 +13,7 @@ export function Education() {
     },
     {
       degree: "Intermediate (Class XII)",
-      institution: "Your College Name",
+      institution: "Narayana Junior College Anantapur, Andhra Pradesh, India",
       duration: "2019 - 2021",
       grade: "Percentage: 96.1%",
       icon: Award,
@@ -21,7 +21,7 @@ export function Education() {
     },
     {
       degree: "SSC (Class X)",
-      institution: "Your School Name",
+      institution: "Prasad Concept EM High School Anantapur, Andhra Pradesh, India",
       duration: "2019",
       grade: "Percentage: 96.5%",
       icon: Award,
@@ -107,7 +107,7 @@ export function Education() {
             <div className="grid sm:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">8.94</div>
-                <div className="text-blue-100">B.Tech CGPA</div>
+                <div className="text-blue-100">Bachelor of Technology CGPA</div>
               </div>
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">96.1%</div>

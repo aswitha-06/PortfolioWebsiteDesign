@@ -15,7 +15,7 @@ export function Certifications() {
     {
       title: "NPTEL – Introduction to Internet of Things",
       issuer: "NPTEL",
-      date: "2024",
+      date: "2025",
       description:
         "Foundational understanding of IoT concepts, protocols, and applications",
       skills: ["IoT Fundamentals", "Sensors", "Networking", "Cloud Integration"],
@@ -23,7 +23,7 @@ export function Certifications() {
     {
       title: "Infosys Springboard - Java",
       issuer: "Infosys Springboard",
-      date: "2023",
+      date: "2024",
       description:
         "Advanced Java programming concepts and industry best practices",
       skills: ["Java", "OOP", "Collections", "Exception Handling"],
