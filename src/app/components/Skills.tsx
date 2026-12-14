@@ -1,6 +1,6 @@
 import { Card } from "./ui/card";
 import { Badge } from "./ui/badge";
-import { Code2, Globe, Brain, Wrench } from "lucide-react";
+import { Code2, Globe, Brain, Wrench, Database } from "lucide-react";
 
 export function Skills() {
   const skillCategories = [
@@ -12,11 +12,18 @@ export function Skills() {
       iconColor: "text-[#2563EB]",
     },
     {
-      title: "Web Technologies",
+      title: "Web Development",
       icon: Globe,
       skills: ["HTML", "CSS", "JavaScript", "React.js"],
       color: "bg-green-100",
       iconColor: "text-green-600",
+    },
+    {
+      title: "Databases",
+      icon: Database,
+      skills: ["SQL", "MongoDB", "Firebase"],
+      color: "bg-cyan-100",
+      iconColor: "text-cyan-700",
     },
     {
       title: "Concepts",
@@ -49,7 +56,7 @@ export function Skills() {
         </div>
 
         {/* Skills Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
           {skillCategories.map((category, index) => (
             <Card
               key={index}

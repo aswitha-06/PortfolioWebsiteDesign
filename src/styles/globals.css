@@ -1,0 +1,114 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #07111f;
+  color: #e2e8f0;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.35);
+  color: #ffffff;
+}
+
+.portfolio-shell {
+  background:
+    radial-gradient(circle at 15% 8%, rgba(37, 99, 235, 0.11), transparent 24rem),
+    #07111f;
+  color: #e2e8f0;
+}
+
+.portfolio-shell main > section {
+  position: relative;
+  overflow: hidden;
+  background: #07111f !important;
+  border-top: 1px solid rgba(148, 163, 184, 0.08);
+}
+
+.portfolio-shell main > section:nth-child(even) {
+  background: #0a1626 !important;
+}
+
+.portfolio-shell [data-slot="card"] {
+  border: 1px solid rgba(96, 165, 250, 0.14) !important;
+  background: #0f1d30 !important;
+  background-image: none !important;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.18) !important;
+}
+
+.portfolio-shell [data-slot="card"]:hover {
+  border-color: rgba(96, 165, 250, 0.32) !important;
+  box-shadow: 0 22px 65px rgba(0, 0, 0, 0.28) !important;
+}
+
+.portfolio-shell .bg-white,
+.portfolio-shell .bg-gray-50,
+.portfolio-shell .bg-gray-100 {
+  background-color: #101f33 !important;
+}
+
+.portfolio-shell .text-gray-900 {
+  color: #f8fafc !important;
+}
+
+.portfolio-shell .text-gray-700 {
+  color: #cbd5e1 !important;
+}
+
+.portfolio-shell .text-gray-600 {
+  color: #94a3b8 !important;
+}
+
+.portfolio-shell .text-gray-500,
+.portfolio-shell .text-gray-400 {
+  color: #8291a7 !important;
+}
+
+.portfolio-shell input,
+.portfolio-shell textarea {
+  border-color: #2a3a51 !important;
+  background: #0a1626 !important;
+  color: #f8fafc !important;
+}
+
+.portfolio-shell input::placeholder,
+.portfolio-shell textarea::placeholder {
+  color: #64748b;
+}
+
+.portfolio-shell .border-t {
+  border-color: rgba(148, 163, 184, 0.16) !important;
+}
+
+.section-kicker {
+  color: #60a5fa;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.blue-grid {
+  background-image:
+    linear-gradient(rgba(96, 165, 250, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(96, 165, 250, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(to bottom, black, transparent 80%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

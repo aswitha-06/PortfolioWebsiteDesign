@@ -9,7 +9,8 @@ const navLinks = [
   { name: "Projects", href: "#projects" },
   { name: "Education", href: "#education" },
   { name: "Certifications", href: "#certifications" },
-  { name: "Coding Profiles", href: "#coding-profiles" },
+  { name: "Achievements", href: "#achievements" },
+  { name: "Profiles", href: "#coding-profiles" },
   { name: "Resume", href: "#resume" },
   { name: "Contact", href: "#contact" },
 ];
@@ -26,21 +27,26 @@ export function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm shadow-sm z-50">
+    <nav className="fixed top-0 left-0 right-0 bg-[#07111f]/90 backdrop-blur-xl border-b border-white/10 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-xl font-bold text-[#2563EB]">Masineni Aswitha</h1>
+            <button
+              onClick={() => scrollToSection("#home")}
+              className="text-lg font-bold tracking-tight text-white"
+            >
+              Masineni <span className="text-blue-400">Aswitha</span>
+            </button>
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex space-x-1">
+          <div className="hidden xl:flex items-center space-x-0.5">
             {navLinks.map((link) => (
               <button
                 key={link.name}
                 onClick={() => scrollToSection(link.href)}
-                className="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors"
+                className="px-2.5 py-2 rounded-md text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors"
               >
                 {link.name}
               </button>
@@ -48,12 +54,13 @@ export function Navbar() {
           </div>
 
           {/* Mobile menu button */}
-          <div className="lg:hidden">
+          <div className="xl:hidden">
             <Button
               variant="ghost"
               size="icon"
               onClick={() => setIsOpen(!isOpen)}
               aria-label="Toggle menu"
+              className="text-slate-200 hover:bg-white/10 hover:text-white"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
@@ -63,13 +70,13 @@ export function Navbar() {
 
       {/* Mobile Navigation */}
       {isOpen && (
-        <div className="lg:hidden bg-white border-t">
+        <div className="xl:hidden bg-[#0a1626] border-t border-white/10">
           <div className="px-2 pt-2 pb-3 space-y-1">
             {navLinks.map((link) => (
               <button
                 key={link.name}
                 onClick={() => scrollToSection(link.href)}
-                className="block w-full text-left px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors"
+                className="block w-full text-left px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors"
               >
                 {link.name}
               </button>

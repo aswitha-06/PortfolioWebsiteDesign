@@ -6,7 +6,7 @@ export function Education() {
     {
       degree: "Bachelor of Technology in Computer Science Engineering",
       institution: "Srinivasa Ramanujan Institute of Technology Anantapur, Andhra Pradesh, India",
-      duration: "2021 - 2025",
+      duration: "2023 - 2027",
       grade: "CGPA: 8.85",
       icon: GraduationCap,
       color: "bg-blue-600",
@@ -14,7 +14,7 @@ export function Education() {
     {
       degree: "Intermediate (Class XII)",
       institution: "Narayana Junior College Anantapur, Andhra Pradesh, India",
-      duration: "2019 - 2021",
+      duration: "2021 - 2023",
       grade: "Percentage: 96.1%",
       icon: Award,
       color: "bg-green-600",
@@ -22,7 +22,7 @@ export function Education() {
     {
       degree: "SSC (Class X)",
       institution: "Prasad Concept EM High School Anantapur, Andhra Pradesh, India",
-      duration: "2019",
+      duration: "2021",
       grade: "Percentage: 96.5%",
       icon: Award,
       color: "bg-purple-600",

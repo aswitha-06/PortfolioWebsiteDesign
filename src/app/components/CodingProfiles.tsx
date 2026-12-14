@@ -111,16 +111,26 @@ export function CodingProfiles() {
                 <Button
                   variant="secondary"
                   className="bg-white text-[#2563EB] hover:bg-gray-100"
+                  asChild
                 >
-                  <Github className="mr-2 h-4 w-4" />
-                  Follow on GitHub
+                  <a href="https://github.com/aswitha-06" target="_blank" rel="noopener noreferrer">
+                    <Github className="mr-2 h-4 w-4" />
+                    Follow on GitHub
+                  </a>
                 </Button>
                 <Button
                   variant="secondary"
                   className="bg-white text-[#2563EB] hover:bg-gray-100"
+                  asChild
                 >
-                  <Linkedin className="mr-2 h-4 w-4" />
-                  Connect on LinkedIn
+                  <a
+                    href="https://www.linkedin.com/in/aswitha-masineni"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <Linkedin className="mr-2 h-4 w-4" />
+                    Connect on LinkedIn
+                  </a>
                 </Button>
               </div>
             </div>

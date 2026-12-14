@@ -41,8 +41,16 @@ export function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission
-    alert("Thank you for your message! I'll get back to you soon.");
+    const form = new FormData(e.currentTarget as HTMLFormElement);
+    const name = String(form.get("name") ?? "");
+    const email = String(form.get("email") ?? "");
+    const subject = String(form.get("subject") ?? "Portfolio enquiry");
+    const message = String(form.get("message") ?? "");
+    const body = `Hello Aswitha,\n\n${message}\n\nFrom: ${name}\nEmail: ${email}`;
+
+    window.location.href = `mailto:aswithamasineni25@gmail.com?subject=${encodeURIComponent(
+      subject,
+    )}&body=${encodeURIComponent(body)}`;
   };
 
   return (
@@ -132,6 +140,7 @@ export function Contact() {
                 <Label htmlFor="name">Your Name</Label>
                 <Input
                   id="name"
+                  name="name"
                   placeholder="Enter your name"
                   required
                   className="border-gray-300"
@@ -142,6 +151,7 @@ export function Contact() {
                 <Label htmlFor="email">Email Address</Label>
                 <Input
                   id="email"
+                  name="email"
                   type="email"
                   placeholder="your.email@example.com"
                   required
@@ -153,6 +163,7 @@ export function Contact() {
                 <Label htmlFor="subject">Subject</Label>
                 <Input
                   id="subject"
+                  name="subject"
                   placeholder="What is this regarding?"
                   required
                   className="border-gray-300"
@@ -163,6 +174,7 @@ export function Contact() {
                 <Label htmlFor="message">Message</Label>
                 <Textarea
                   id="message"
+                  name="message"
                   placeholder="Tell me about your project or opportunity..."
                   rows={6}
                   required

@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Heart } from "lucide-react";
+import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
 
 export function Footer() {
   const scrollToTop = () => {
@@ -6,15 +6,14 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-gray-900 text-white py-12">
+    <footer className="bg-[#050d18] text-white py-10 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* About Column */}
           <div>
             <h3 className="text-xl font-bold mb-4">Masineni Aswitha</h3>
             <p className="text-gray-400 leading-relaxed">
-              B.Tech Computer Science Engineering Student | Java Developer | 
-              Web Development Enthusiast
+              Software Developer | Java | Full Stack Development
             </p>
           </div>
 
@@ -51,7 +50,7 @@ export function Footer() {
             <h3 className="text-xl font-bold mb-4">Connect</h3>
             <div className="flex gap-4">
               <a
-                href="https://github.com"
+                href="https://github.com/aswitha-06"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-gray-800 rounded-lg hover:bg-[#2563EB] transition-colors"
@@ -60,7 +59,7 @@ export function Footer() {
                 <Github className="h-5 w-5" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/aswitha-masineni"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-gray-800 rounded-lg hover:bg-[#2563EB] transition-colors"
@@ -69,7 +68,7 @@ export function Footer() {
                 <Linkedin className="h-5 w-5" />
               </a>
               <a
-                href="mailto:aswitha@example.com"
+                href="mailto:aswithamasineni25@gmail.com"
                 className="p-3 bg-gray-800 rounded-lg hover:bg-[#2563EB] transition-colors"
                 aria-label="Email"
               >
@@ -80,7 +79,10 @@ export function Footer() {
               onClick={scrollToTop}
               className="mt-4 text-sm text-gray-400 hover:text-white transition-colors"
             >
-              ↑ Back to Top
+              <span className="inline-flex items-center gap-2">
+                <ArrowUp className="h-4 w-4" />
+                Back to top
+              </span>
             </button>
           </div>
         </div>
@@ -91,10 +93,7 @@ export function Footer() {
             <p className="text-gray-400 text-sm text-center md:text-left">
               © 2026 Masineni Aswitha. All rights reserved.
             </p>
-            <p className="text-gray-400 text-sm flex items-center gap-1">
-              Made with <Heart className="h-4 w-4 text-red-500 fill-red-500" /> 
-              <span className="ml-1">for recruiters</span>
-            </p>
+            <p className="text-gray-400 text-sm">Built for opportunities and meaningful work.</p>
           </div>
         </div>
       </div>

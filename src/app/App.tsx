@@ -5,6 +5,7 @@ import { Skills } from "./components/Skills";
 import { Projects } from "./components/Projects";
 import { Education } from "./components/Education";
 import { Certifications } from "./components/Certifications";
+import { Achievements } from "./components/Achievements";
 import { CodingProfiles } from "./components/CodingProfiles";
 import { Resume } from "./components/Resume";
 import { Hobbies } from "./components/Hobbies";
@@ -13,7 +14,7 @@ import { Footer } from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="portfolio-shell min-h-screen">
       <Navbar />
       <main>
         <Hero />
@@ -22,6 +23,7 @@ export default function App() {
         <Projects />
         <Education />
         <Certifications />
+        <Achievements />
         <CodingProfiles />
         <Resume />
         <Hobbies />

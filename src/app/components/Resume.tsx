@@ -76,8 +76,9 @@ export function Resume() {
                       help recruiters quickly identify key qualifications.
                     </p>
                     <div className="bg-blue-50 p-4 rounded-lg mt-4">
-                      <p className="text-sm text-[#2563EB] font-medium">
-                        📄 Format: PDF
+                      <p className="text-sm text-[#2563EB] font-medium flex items-center gap-2">
+                        <FileText className="h-4 w-4" />
+                        Format: PDF
                       </p>
                       <p className="text-sm text-gray-600 mt-1">
                         Last Updated: June 2026

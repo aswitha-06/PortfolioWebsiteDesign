@@ -9,7 +9,9 @@ import {
   BrainCircuit,
 } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
-import aiStudyAssistantImage from "../../assets/ai-study-assistant.jpg";
+import greenCartImage from "../../assets/greencart-project.png";
+import placeArchiveImage from "../../assets/placearchive-project.png";
+import aiStudyAssistantImage from "../../assets/ai-study-assistant-project.png";
 
 export function Projects() {
   const projects = [
@@ -28,8 +30,7 @@ export function Projects() {
         "Performance optimized",
       ],
       tech: ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
-      image:
-        "https://images.unsplash.com/photo-1760531932589-2e2780a854a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBncm9jZXJ5JTIwc2hvcHBpbmclMjBvbmxpbmUlMjBpbnRlcmZhY2V8ZW58MXx8fHwxNzgwMzMyNTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      image: greenCartImage,
       icon: ShoppingCart,
       color: "text-green-600",
       bgColor: "bg-green-100",
@@ -41,18 +42,23 @@ export function Projects() {
       description:
         "A comprehensive placement communication system designed to streamline placement activities. Features distinct modules for admin, alumni, and students with role-based authentication, company updates, job postings, and interview experience sharing.",
       features: [
-        "Multi-role authentication system",
+        "Firebase Authentication",
         "Admin dashboard & management",
         "Alumni network integration",
         "Student profile management",
         "Company & job updates",
         "Interview experience sharing",
         "Real-time notifications",
-        "MongoDB database backend",
+        "Cloud Firestore database",
       ],
-      tech: ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
-      image:
-        "https://images.unsplash.com/photo-1707904633074-20fb8f8f865a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwbGFjZW1lbnQlMjBtYW5hZ2VtZW50JTIwc3lzdGVtfGVufDF8fHx8MTc4MDMzMjU0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      tech: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Firebase Authentication",
+        "Firestore",
+      ],
+      image: placeArchiveImage,
       icon: Briefcase,
       color: "text-blue-600",
       bgColor: "bg-blue-100",
@@ -110,9 +116,9 @@ export function Projects() {
                   <ImageWithFallback
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#07111f]/55 via-transparent to-transparent"></div>
                   <div className={`absolute top-4 left-4 p-3 rounded-full ${project.bgColor}`}>
                     <project.icon className={`h-6 w-6 ${project.color}`} />
                   </div>
