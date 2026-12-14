@@ -10,32 +10,32 @@ export function Contact() {
     {
       icon: Mail,
       label: "Email",
-      value: "aswitha@example.com",
-      href: "mailto:aswitha@example.com",
+      value: "aswithamasineni25@gmail.com",
+      href: "mailto:aswithamasineni25@gmail.com",
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+91 XXXXX XXXXX",
-      href: "tel:+91XXXXXXXXXX",
+      value: "+91 7893415292",
+      href: "tel:+917893415292",
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "Your City, India",
+      value: "Anantapur, Andhra Pradesh",
       href: null,
     },
     {
       icon: Github,
       label: "GitHub",
-      value: "@masineniaswitha",
-      href: "https://github.com",
+      value: "aswitha-06",
+      href: "https://github.com/aswitha-06",
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "Masineni Aswitha",
-      href: "https://linkedin.com",
+      value: "www.linkedin.com/in/aswitha-masineni",
+      href: "https://www.linkedin.com/in/aswitha-masineni",
     },
   ];
 

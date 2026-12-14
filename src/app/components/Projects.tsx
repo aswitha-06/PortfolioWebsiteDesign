@@ -41,9 +41,9 @@ export function Projects() {
         "Company & job updates",
         "Interview experience sharing",
         "Real-time notifications",
-        "MySQL database backend",
+        "MongoDB database backend",
       ],
-      tech: ["HTML", "CSS", "Java", "Servlets", "MySQL"],
+      tech: ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
       image:
         "https://images.unsplash.com/photo-1707904633074-20fb8f8f865a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwbGFjZW1lbnQlMjBtYW5hZ2VtZW50JTIwc3lzdGVtfGVufDF8fHx8MTc4MDMzMjU0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       icon: Briefcase,

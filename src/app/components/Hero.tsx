@@ -63,7 +63,7 @@ export function Hero() {
             {/* Social Links */}
             <div className="flex gap-4 pt-4">
               <a
-                href="https://github.com"
+                href="https://github.com/aswitha-06"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-full bg-gray-100 hover:bg-[#2563EB] hover:text-white transition-colors"
@@ -72,7 +72,7 @@ export function Hero() {
                 <Github className="h-5 w-5" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/aswitha-masineni"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-full bg-gray-100 hover:bg-[#2563EB] hover:text-white transition-colors"

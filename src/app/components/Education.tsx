@@ -7,7 +7,7 @@ export function Education() {
       degree: "Bachelor of Technology in Computer Science Engineering",
       institution: "Srinivasa Ramanujan Institute of Technology Anantapur, Andhra Pradesh, India",
       duration: "2021 - 2025",
-      grade: "CGPA: 8.94",
+      grade: "CGPA: 8.85",
       icon: GraduationCap,
       color: "bg-blue-600",
     },
@@ -106,7 +106,7 @@ export function Education() {
             </h3>
             <div className="grid sm:grid-cols-3 gap-6">
               <div className="text-center">
-                <div className="text-4xl font-bold mb-2">8.94</div>
+                <div className="text-4xl font-bold mb-2">8.85</div>
                 <div className="text-blue-100">Bachelor of Technology CGPA</div>
               </div>
               <div className="text-center">

@@ -6,43 +6,33 @@ export function CodingProfiles() {
   const profiles = [
     {
       name: "GitHub",
-      username: "@masineniaswitha",
+      username: "aswitha-06",
       description: "Open source projects and code repositories",
       icon: Github,
       color: "bg-gray-900",
       hoverColor: "hover:bg-gray-800",
       stats: "Projects & Contributions",
-      url: "https://github.com",
+      url: "https://github.com/aswitha-06",
     },
     {
       name: "LeetCode",
-      username: "masineniaswitha",
+      username: "aswitha_25",
       description: "Data structures and algorithm problems",
       icon: Code2,
       color: "bg-orange-600",
       hoverColor: "hover:bg-orange-700",
       stats: "Problem Solving",
-      url: "https://leetcode.com",
-    },
-    {
-      name: "HackerRank",
-      username: "masineniaswitha",
-      description: "Coding challenges and certifications",
-      icon: Terminal,
-      color: "bg-green-600",
-      hoverColor: "hover:bg-green-700",
-      stats: "Competitive Programming",
-      url: "https://hackerrank.com",
+      url: "https://leetcode.com/aswitha_25",
     },
     {
       name: "LinkedIn",
-      username: "Masineni Aswitha",
+      username: "www.linkedin.com/in/aswitha-masineni",
       description: "Professional networking and achievements",
       icon: Linkedin,
       color: "bg-blue-700",
       hoverColor: "hover:bg-blue-800",
       stats: "Professional Network",
-      url: "https://linkedin.com",
+      url: "https://www.linkedin.com/in/aswitha-masineni",
     },
   ];
 
@@ -61,7 +51,7 @@ export function CodingProfiles() {
         </div>
 
         {/* Profiles Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {profiles.map((profile, index) => (
             <Card
               key={index}
