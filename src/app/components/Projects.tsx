@@ -26,8 +26,8 @@ export function Projects() {
       icon: ShoppingCart,
       color: "text-green-600",
       bgColor: "bg-green-100",
-      liveUrl: "https://drive.google.com/drive/folders/1aPNZq3XTYkqjs7LDMlAGUioEPknUqCvz",
-      showCode: false,
+      liveUrl: "https://greencart-l9zt-gamma.vercel.app/",
+      codeUrl: "https://github.com/aswitha-06/greencart",
     },
     {
       title: "PlaceArchive – Placement Management System",
@@ -49,7 +49,8 @@ export function Projects() {
       icon: Briefcase,
       color: "text-blue-600",
       bgColor: "bg-blue-100",
-      showCode: true,
+      liveUrl: "https://place-archive-mini-project.vercel.app",
+      codeUrl: "https://github.com/aswitha-06/PlaceArchive_MiniProject",
     },
   ];
 
@@ -135,22 +136,27 @@ export function Projects() {
 
                   {/* Buttons */}
                   <div className="flex flex-wrap gap-3">
-                    {project.showCode && (
+                    {project.codeUrl && (
                       <Button
                         variant="outline"
                         className="border-[#2563EB] text-[#2563EB] hover:bg-blue-50"
+                        asChild
                       >
-                        <Github className="mr-2 h-4 w-4" />
-                        View Code
+                        <a href={project.codeUrl} target="_blank" rel="noopener noreferrer">
+                          <Github className="mr-2 h-4 w-4" />
+                          View Code
+                        </a>
                       </Button>
                     )}
                     {project.liveUrl && (
                       <Button
                         className="bg-[#2563EB] hover:bg-blue-700"
-                        onClick={() => window.open(project.liveUrl, "_blank")}
+                        asChild
                       >
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        Live Demo
+                        <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                          <ExternalLink className="mr-2 h-4 w-4" />
+                          Live Demo
+                        </a>
                       </Button>
                     )}
                   </div>

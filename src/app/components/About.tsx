@@ -20,7 +20,7 @@ export function About() {
     },
     {
       icon: Award,
-      title: "8.94 CGPA",
+      title: "8.85 CGPA",
       description: "Consistent academic excellence throughout B.Tech",
     },
   ];

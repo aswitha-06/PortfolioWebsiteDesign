@@ -2,6 +2,11 @@ import { Card } from "./ui/card";
 import { Button } from "./ui/button";
 import { Download, FileText, Eye } from "lucide-react";
 
+const resumeViewUrl =
+  "https://drive.google.com/file/d/1yN9fVxc54atDftv5rr1Afzscc_A3Hxrt/view?usp=drive_link";
+const resumeDownloadUrl =
+  "https://drive.google.com/uc?export=download&id=1yN9fVxc54atDftv5rr1Afzscc_A3Hxrt";
+
 export function Resume() {
   return (
     <section id="resume" className="py-20 bg-white">
@@ -43,7 +48,7 @@ export function Resume() {
                   </h4>
                   <div className="space-y-3">
                     {[
-                      "Academic Excellence (CGPA: 8.94)",
+                      "Academic Excellence (CGPA: 8.85)",
                       "Full Stack Development Skills",
                       "Java & DSA Expertise",
                       "Real-world Project Experience",
@@ -87,17 +92,23 @@ export function Resume() {
                 <Button
                   className="flex-1 bg-[#2563EB] hover:bg-blue-700 h-12"
                   size="lg"
+                  asChild
                 >
-                  <Download className="mr-2 h-5 w-5" />
-                  Download Resume
+                  <a href={resumeDownloadUrl} target="_blank" rel="noopener noreferrer">
+                    <Download className="mr-2 h-5 w-5" />
+                    Download Resume
+                  </a>
                 </Button>
                 <Button
                   variant="outline"
                   className="flex-1 border-[#2563EB] text-[#2563EB] hover:bg-blue-50 h-12"
                   size="lg"
+                  asChild
                 >
-                  <Eye className="mr-2 h-5 w-5" />
-                  Preview Online
+                  <a href={resumeViewUrl} target="_blank" rel="noopener noreferrer">
+                    <Eye className="mr-2 h-5 w-5" />
+                    Preview Online
+                  </a>
                 </Button>
               </div>
             </div>

@@ -1,6 +1,10 @@
 import { Github, Linkedin, Download, FolderGit2, Mail } from "lucide-react";
 import { Button } from "./ui/button";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import profilePhoto from "../../assets/aswitha-profile.png";
+
+const resumeDownloadUrl =
+  "https://drive.google.com/uc?export=download&id=1yN9fVxc54atDftv5rr1Afzscc_A3Hxrt";
 
 export function Hero() {
   const scrollToSection = (href: string) => {
@@ -44,12 +48,15 @@ export function Hero() {
                 <FolderGit2 className="mr-2 h-4 w-4" />
                 View Projects
               </Button>
-              <Button 
+              <Button
                 variant="outline"
                 className="border-[#2563EB] text-[#2563EB] hover:bg-blue-50"
+                asChild
               >
-                <Download className="mr-2 h-4 w-4" />
-                Download Resume
+                <a href={resumeDownloadUrl} target="_blank" rel="noopener noreferrer">
+                  <Download className="mr-2 h-4 w-4" />
+                  Download Resume
+                </a>
               </Button>
               <Button 
                 variant="outline"
@@ -88,9 +95,9 @@ export function Hero() {
             <div className="relative w-full max-w-md">
               <div className="absolute inset-0 bg-gradient-to-br from-[#2563EB] to-blue-300 rounded-full blur-3xl opacity-20"></div>
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1580894908361-967195033215?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBmZW1hbGUlMjBjb21wdXRlciUyMHNjaWVuY2UlMjBkZXZlbG9wZXIlMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzgwMzMyNTQxfDA&ixlib=rb-4.1.0&q=80&w=1080"
+                src={profilePhoto}
                 alt="Masineni Aswitha - Software Developer"
-                className="relative rounded-2xl shadow-2xl w-full h-auto"
+                className="relative aspect-[4/5] w-full rounded-2xl object-cover object-top shadow-2xl"
               />
             </div>
           </div>
