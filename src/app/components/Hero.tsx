@@ -96,7 +96,7 @@ export function Hero() {
 
           {/* Image */}
           <div className="relative flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-sm lg:max-w-md">
+            <div className="relative w-full max-w-[21rem] lg:max-w-[24.5rem]">
               <div className="absolute -inset-8 bg-blue-500/20 rounded-full blur-3xl"></div>
               <div className="absolute -inset-3 rounded-3xl border border-blue-400/20"></div>
               <ImageWithFallback

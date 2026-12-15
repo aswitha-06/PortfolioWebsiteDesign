@@ -37,24 +37,17 @@ export function About() {
             <div className="space-y-5 text-gray-600 leading-relaxed">
               <p>
                 I am a Computer Science and Engineering student at Srinivasa
-                Ramanujan Institute of Technology, with a strong interest in
-                software development and problem-solving.
+                Ramanujan Institute of Technology, interested in software
+                development and problem-solving. I enjoy building practical
+                applications and have hands-on experience with Java, web
+                technologies, databases, and full-stack development through
+                academic and personal projects.
               </p>
               <p>
-                I enjoy building practical applications and exploring technologies
-                that help solve real-world problems. I have hands-on experience
-                with Java, web development, databases, and full-stack application
-                development through academic and personal projects.
-              </p>
-              <p>
-                I am focused on strengthening my programming skills, understanding
-                software development concepts, and exploring emerging technologies,
-                including Artificial Intelligence and Machine Learning.
-              </p>
-              <p>
-                I believe in continuous learning, taking on new challenges, and
-                turning ideas into meaningful solutions. My goal is to grow as a
-                software developer and contribute to useful, reliable applications.
+                I am passionate about continuous learning and exploring technologies
+                such as Artificial Intelligence and Machine Learning. My goal is to
+                grow as a software developer and contribute to building useful,
+                reliable applications.
               </p>
             </div>
           </div>
