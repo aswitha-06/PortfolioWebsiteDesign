@@ -54,7 +54,7 @@ export function Certifications() {
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Certifications
           </h2>
-          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-[#EC4899] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Professional certifications and continuous learning achievements
           </p>
@@ -70,10 +70,10 @@ export function Certifications() {
               <div className="space-y-4">
                 {/* Icon and Date */}
                 <div className="flex items-start justify-between">
-                  <div className="p-3 rounded-lg bg-blue-100">
-                    <Award className="h-6 w-6 text-[#2563EB]" />
+                  <div className="p-3 rounded-lg bg-[#EC4899]/10">
+                    <Award className="h-6 w-6 text-[#EC4899]" />
                   </div>
-                  <Badge variant="secondary" className="bg-green-100 text-green-700">
+                  <Badge variant="secondary" className="bg-[#EC4899]/10 text-[#F9A8D4]">
                     {cert.date}
                   </Badge>
                 </div>
@@ -92,7 +92,7 @@ export function Certifications() {
                 {/* Skills */}
                 <div>
                   <div className="flex items-center gap-2 mb-2">
-                    <CheckCircle className="h-4 w-4 text-green-600" />
+                    <CheckCircle className="h-4 w-4 text-[#EC4899]" />
                     <span className="text-sm font-semibold text-gray-700">
                       Skills Gained:
                     </span>
@@ -102,7 +102,7 @@ export function Certifications() {
                       <Badge
                         key={skillIndex}
                         variant="outline"
-                        className="text-xs border-blue-200 text-gray-700"
+                        className="text-xs border-[#49334F] text-gray-700"
                       >
                         {skill}
                       </Badge>
@@ -114,7 +114,7 @@ export function Certifications() {
                   href={cert.credentialUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB] transition-colors hover:text-blue-700 hover:underline"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#EC4899] transition-colors hover:text-[#F9A8D4] hover:underline"
                   aria-label={`View ${cert.title} certificate`}
                 >
                   View Certificate
@@ -127,7 +127,7 @@ export function Certifications() {
 
         {/* Additional Learning Section */}
         <div className="mt-12">
-          <Card className="p-8 border-none bg-gradient-to-br from-blue-50 to-white shadow-md">
+          <Card className="p-8 border-none bg-gradient-to-br from-[#2B1933] to-[#1E1025] shadow-md">
             <div className="text-center space-y-4">
               <h3 className="text-xl font-bold text-gray-900">
                 Continuous Learning & Development
@@ -141,7 +141,7 @@ export function Certifications() {
                   (topic, index) => (
                     <Badge
                       key={index}
-                      className="bg-[#2563EB] text-white hover:bg-blue-700"
+                      className="bg-[#EC4899] text-white hover:bg-[#DB2777]"
                     >
                       {topic}
                     </Badge>

@@ -9,8 +9,8 @@ export function CodingProfiles() {
       username: "aswitha-06",
       description: "Open source projects and code repositories",
       icon: Github,
-      color: "bg-gray-900",
-      hoverColor: "hover:bg-gray-800",
+      color: "bg-[#EC4899]",
+      hoverColor: "hover:bg-[#DB2777]",
       stats: "Projects & Contributions",
       url: "https://github.com/aswitha-06",
     },
@@ -19,8 +19,8 @@ export function CodingProfiles() {
       username: "aswitha_25",
       description: "Data structures and algorithm problems",
       icon: Code2,
-      color: "bg-orange-600",
-      hoverColor: "hover:bg-orange-700",
+      color: "bg-[#EC4899]",
+      hoverColor: "hover:bg-[#DB2777]",
       stats: "Problem Solving",
       url: "https://leetcode.com/aswitha_25",
     },
@@ -29,22 +29,22 @@ export function CodingProfiles() {
       username: "www.linkedin.com/in/aswitha-masineni",
       description: "Professional networking and achievements",
       icon: Linkedin,
-      color: "bg-blue-700",
-      hoverColor: "hover:bg-blue-800",
+      color: "bg-[#EC4899]",
+      hoverColor: "hover:bg-[#BE185D]",
       stats: "Professional Network",
       url: "https://www.linkedin.com/in/aswitha-masineni",
     },
   ];
 
   return (
-    <section id="coding-profiles" className="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <section id="coding-profiles" className="py-20 bg-gradient-to-br from-[#2B1933] via-[#1E1025] to-[#2B1933]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Coding Profiles
           </h2>
-          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-[#EC4899] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Connect with me on various coding platforms and professional networks
           </p>
@@ -68,7 +68,7 @@ export function CodingProfiles() {
                   <h3 className="text-xl font-bold text-gray-900 mb-1">
                     {profile.name}
                   </h3>
-                  <p className="text-sm text-[#2563EB] font-medium mb-2">
+                  <p className="text-sm text-[#EC4899] font-medium mb-2">
                     {profile.username}
                   </p>
                   <p className="text-sm text-gray-600 mb-3">
@@ -100,17 +100,17 @@ export function CodingProfiles() {
 
         {/* Call to Action */}
         <div className="mt-12">
-          <Card className="p-8 border-none bg-gradient-to-r from-[#2563EB] to-blue-700 text-white shadow-xl">
+          <Card className="p-8 border-none bg-gradient-to-r from-[#EC4899] to-[#BE185D] text-white shadow-xl">
             <div className="text-center space-y-4">
               <h3 className="text-2xl font-bold">Let's Connect!</h3>
-              <p className="max-w-2xl mx-auto text-blue-100">
+              <p className="max-w-2xl mx-auto text-[#F9A8D4]">
                 I'm always open to discussing new opportunities, collaborations, 
                 and interesting projects. Feel free to reach out on any of these platforms!
               </p>
               <div className="flex flex-wrap justify-center gap-4 pt-4">
                 <Button
                   variant="secondary"
-                  className="bg-white text-[#2563EB] hover:bg-gray-100"
+                  className="bg-white text-[#EC4899] hover:bg-gray-100"
                   asChild
                 >
                   <a href="https://github.com/aswitha-06" target="_blank" rel="noopener noreferrer">
@@ -120,7 +120,7 @@ export function CodingProfiles() {
                 </Button>
                 <Button
                   variant="secondary"
-                  className="bg-white text-[#2563EB] hover:bg-gray-100"
+                  className="bg-white text-[#EC4899] hover:bg-gray-100"
                   asChild
                 >
                   <a

@@ -9,7 +9,7 @@ export function Education() {
       duration: "2023 - 2027",
       grade: "CGPA: 8.85",
       icon: GraduationCap,
-      color: "bg-blue-600",
+      color: "bg-[#EC4899]",
     },
     {
       degree: "Intermediate (Class XII)",
@@ -17,7 +17,7 @@ export function Education() {
       duration: "2021 - 2023",
       grade: "Percentage: 96.1%",
       icon: Award,
-      color: "bg-green-600",
+      color: "bg-[#EC4899]",
     },
     {
       degree: "SSC (Class X)",
@@ -25,19 +25,19 @@ export function Education() {
       duration: "2021",
       grade: "Percentage: 96.5%",
       icon: Award,
-      color: "bg-purple-600",
+      color: "bg-[#EC4899]",
     },
   ];
 
   return (
-    <section id="education" className="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <section id="education" className="py-20 bg-gradient-to-br from-[#2B1933] via-[#1E1025] to-[#2B1933]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Education
           </h2>
-          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-[#EC4899] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Academic excellence and continuous learning journey
           </p>
@@ -79,7 +79,7 @@ export function Education() {
                           <div className="flex flex-col sm:flex-row sm:items-center gap-2 text-sm">
                             <span className="text-gray-500">{edu.duration}</span>
                             <span className="hidden sm:inline text-gray-400">•</span>
-                            <span className="font-semibold text-[#2563EB]">
+                            <span className="font-semibold text-[#EC4899]">
                               {edu.grade}
                             </span>
                           </div>
@@ -100,22 +100,22 @@ export function Education() {
 
         {/* Academic Highlights */}
         <div className="mt-12 max-w-4xl mx-auto">
-          <Card className="p-8 border-none bg-gradient-to-br from-blue-600 to-blue-700 text-white shadow-xl">
+          <Card className="p-8 border-none bg-gradient-to-br from-[#EC4899] to-[#BE185D] text-white shadow-xl">
             <h3 className="text-2xl font-bold mb-6 text-center">
               Academic Highlights
             </h3>
             <div className="grid sm:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">8.85</div>
-                <div className="text-blue-100">Bachelor of Technology CGPA</div>
+                <div className="text-[#F9A8D4]">Bachelor of Technology CGPA</div>
               </div>
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">96.1%</div>
-                <div className="text-blue-100">Intermediate</div>
+                <div className="text-[#F9A8D4]">Intermediate</div>
               </div>
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">96.5%</div>
-                <div className="text-blue-100">SSC</div>
+                <div className="text-[#F9A8D4]">SSC</div>
               </div>
             </div>
           </Card>

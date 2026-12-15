@@ -15,7 +15,7 @@ export function Resume() {
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Resume
           </h2>
-          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-[#EC4899] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Explore my education, technical skills, projects, certifications, and
             achievements.
@@ -25,7 +25,7 @@ export function Resume() {
         <Card className="max-w-2xl mx-auto p-6 sm:p-8">
           <div className="flex flex-col sm:flex-row gap-4">
             <Button
-              className="flex-1 bg-[#2563EB] hover:bg-blue-500 h-12 shadow-lg shadow-blue-950/20"
+              className="flex-1 bg-[#EC4899] hover:bg-[#DB2777] h-12 shadow-lg shadow-[#1E1025]/20"
               size="lg"
               asChild
             >
@@ -36,7 +36,7 @@ export function Resume() {
             </Button>
             <Button
               variant="outline"
-              className="flex-1 border-blue-400/40 text-blue-300 hover:bg-blue-500/10 hover:text-white h-12"
+              className="flex-1 border-[#F9A8D4]/40 text-[#F9A8D4] hover:bg-[#EC4899]/10 hover:text-white h-12"
               size="lg"
               asChild
             >

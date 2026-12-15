@@ -55,8 +55,8 @@ export function About() {
           <div className="grid sm:grid-cols-2 gap-4">
             {highlights.map((item) => (
               <Card key={item.title} className="p-5 transition-all hover:-translate-y-1">
-                <div className="p-2.5 rounded-lg bg-blue-500/10 border border-blue-400/20 w-fit mb-5">
-                  <item.icon className="h-5 w-5 text-blue-400" />
+                <div className="p-2.5 rounded-lg bg-[#EC4899]/10 border border-[#F9A8D4]/20 w-fit mb-5">
+                  <item.icon className="h-5 w-5 text-[#EC4899]" />
                 </div>
                 <h3 className="font-bold text-gray-900 mb-2">{item.title}</h3>
                 <p className="text-sm text-gray-600 leading-relaxed">

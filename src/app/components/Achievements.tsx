@@ -45,10 +45,10 @@ export function Achievements() {
               className="p-6 transition-all hover:-translate-y-1"
             >
               <div className="flex items-center justify-between mb-8">
-                <div className="p-3 rounded-xl bg-blue-500/10 border border-blue-400/20">
-                  <achievement.icon className="h-6 w-6 text-blue-400" />
+                <div className="p-3 rounded-xl bg-[#EC4899]/10 border border-[#F9A8D4]/20">
+                  <achievement.icon className="h-6 w-6 text-[#EC4899]" />
                 </div>
-                <span className="text-xs font-semibold uppercase tracking-wider text-blue-400">
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#EC4899]">
                   {achievement.label}
                 </span>
               </div>

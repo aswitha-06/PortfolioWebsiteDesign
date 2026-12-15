@@ -27,7 +27,7 @@ export function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-[#07111f]/90 backdrop-blur-xl border-b border-white/10 z-50">
+    <nav className="fixed top-0 left-0 right-0 bg-[#1E1025]/90 backdrop-blur-xl border-b border-[#49334F] z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
@@ -36,7 +36,7 @@ export function Navbar() {
               onClick={() => scrollToSection("#home")}
               className="text-lg font-bold tracking-tight text-white"
             >
-              Masineni <span className="text-blue-400">Aswitha</span>
+              Masineni <span className="text-[#EC4899]">Aswitha</span>
             </button>
           </div>
 
@@ -46,7 +46,7 @@ export function Navbar() {
               <button
                 key={link.name}
                 onClick={() => scrollToSection(link.href)}
-                className="px-2.5 py-2 rounded-md text-[13px] font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors"
+                className="px-2.5 py-2 rounded-md text-[13px] font-medium text-[#C4B5C9] hover:text-white hover:bg-white/5 transition-colors"
               >
                 {link.name}
               </button>
@@ -60,7 +60,7 @@ export function Navbar() {
               size="icon"
               onClick={() => setIsOpen(!isOpen)}
               aria-label="Toggle menu"
-              className="text-slate-200 hover:bg-white/10 hover:text-white"
+              className="text-[#F8F5FA] hover:bg-white/10 hover:text-white"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
@@ -70,13 +70,13 @@ export function Navbar() {
 
       {/* Mobile Navigation */}
       {isOpen && (
-        <div className="xl:hidden bg-[#0a1626] border-t border-white/10">
+        <div className="xl:hidden bg-[#2B1933] border-t border-[#49334F]">
           <div className="px-2 pt-2 pb-3 space-y-1">
             {navLinks.map((link) => (
               <button
                 key={link.name}
                 onClick={() => scrollToSection(link.href)}
-                className="block w-full text-left px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors"
+                className="block w-full text-left px-3 py-2 rounded-md text-base font-medium text-[#C4B5C9] hover:text-white hover:bg-white/5 transition-colors"
               >
                 {link.name}
               </button>

@@ -8,48 +8,48 @@ export function Skills() {
       title: "Programming Languages",
       icon: Code2,
       skills: ["Java", "C"],
-      color: "bg-blue-100",
-      iconColor: "text-[#2563EB]",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
     {
       title: "Web Development",
       icon: Globe,
       skills: ["HTML", "CSS", "JavaScript", "React.js"],
-      color: "bg-green-100",
-      iconColor: "text-green-600",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
     {
       title: "Databases",
       icon: Database,
       skills: ["SQL", "MongoDB", "Firebase"],
-      color: "bg-cyan-100",
-      iconColor: "text-cyan-700",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
     {
       title: "Concepts",
       icon: Brain,
       skills: ["OOP", "Data Structures", "Algorithms", "Problem Solving"],
-      color: "bg-purple-100",
-      iconColor: "text-purple-600",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
     {
       title: "Tools",
       icon: Wrench,
       skills: ["Git", "GitHub", "VS Code"],
-      color: "bg-orange-100",
-      iconColor: "text-orange-600",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
   ];
 
   return (
-    <section id="skills" className="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <section id="skills" className="py-20 bg-gradient-to-br from-[#2B1933] via-[#1E1025] to-[#2B1933]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Technical Skills
           </h2>
-          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-[#EC4899] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             A comprehensive toolkit for building modern, scalable applications
           </p>
@@ -79,7 +79,7 @@ export function Skills() {
                     <Badge
                       key={skillIndex}
                       variant="secondary"
-                      className="bg-gray-100 text-gray-700 hover:bg-[#2563EB] hover:text-white transition-colors"
+                      className="bg-gray-100 text-gray-700 hover:bg-[#EC4899] hover:text-white transition-colors"
                     >
                       {skill}
                     </Badge>
@@ -109,9 +109,9 @@ export function Skills() {
               ].map((strength, index) => (
                 <div
                   key={index}
-                  className="flex items-center gap-2 p-3 rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors"
+                  className="flex items-center gap-2 p-3 rounded-lg bg-[#EC4899]/10 hover:bg-[#EC4899]/15 transition-colors"
                 >
-                  <div className="w-2 h-2 rounded-full bg-[#2563EB]"></div>
+                  <div className="w-2 h-2 rounded-full bg-[#EC4899]"></div>
                   <span className="text-sm text-gray-700">{strength}</span>
                 </div>
               ))}

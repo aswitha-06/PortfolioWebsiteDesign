@@ -54,14 +54,14 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <section id="contact" className="py-20 bg-gradient-to-br from-[#2B1933] via-[#1E1025] to-[#2B1933]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Get In Touch
           </h2>
-          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-[#EC4899] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             I'm currently looking for software development opportunities. 
             Let's connect and discuss how I can contribute to your team!
@@ -95,20 +95,20 @@ export function Contact() {
                       rel={info.href.startsWith("http") ? "noopener noreferrer" : undefined}
                       className="flex items-center gap-4 group"
                     >
-                      <div className="p-3 rounded-lg bg-blue-100 group-hover:bg-[#2563EB] transition-colors">
-                        <info.icon className="h-5 w-5 text-[#2563EB] group-hover:text-white transition-colors" />
+                      <div className="p-3 rounded-lg bg-[#EC4899]/10 group-hover:bg-[#EC4899] transition-colors">
+                        <info.icon className="h-5 w-5 text-[#EC4899] group-hover:text-white transition-colors" />
                       </div>
                       <div>
                         <p className="text-sm text-gray-600">{info.label}</p>
-                        <p className="font-medium text-gray-900 group-hover:text-[#2563EB] transition-colors">
+                        <p className="font-medium text-gray-900 group-hover:text-[#EC4899] transition-colors">
                           {info.value}
                         </p>
                       </div>
                     </a>
                   ) : (
                     <div className="flex items-center gap-4">
-                      <div className="p-3 rounded-lg bg-blue-100">
-                        <info.icon className="h-5 w-5 text-[#2563EB]" />
+                      <div className="p-3 rounded-lg bg-[#EC4899]/10">
+                        <info.icon className="h-5 w-5 text-[#EC4899]" />
                       </div>
                       <div>
                         <p className="text-sm text-gray-600">{info.label}</p>
@@ -121,9 +121,9 @@ export function Contact() {
             </div>
 
             {/* Availability */}
-            <Card className="p-6 border-none bg-gradient-to-br from-[#2563EB] to-blue-700 text-white shadow-lg">
+            <Card className="p-6 border-none bg-gradient-to-br from-[#EC4899] to-[#BE185D] text-white shadow-lg">
               <h4 className="font-bold text-lg mb-2">Availability</h4>
-              <p className="text-blue-100">
+              <p className="text-[#F9A8D4]">
                 Open to full-time opportunities, internships, and freelance projects. 
                 Available to start immediately.
               </p>
@@ -184,7 +184,7 @@ export function Contact() {
 
               <Button
                 type="submit"
-                className="w-full bg-[#2563EB] hover:bg-blue-700 h-12"
+                className="w-full bg-[#EC4899] hover:bg-[#DB2777] h-12"
                 size="lg"
               >
                 <Send className="mr-2 h-5 w-5" />

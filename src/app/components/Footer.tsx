@@ -6,7 +6,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-[#050d18] text-white py-10 border-t border-white/10">
+    <footer className="bg-[#1E1025] text-white py-10 border-t border-[#49334F]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* About Column */}
@@ -53,7 +53,7 @@ export function Footer() {
                 href="https://github.com/aswitha-06"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-3 bg-gray-800 rounded-lg hover:bg-[#2563EB] transition-colors"
+                className="p-3 bg-[#2B1933] rounded-lg hover:bg-[#EC4899] transition-colors"
                 aria-label="GitHub"
               >
                 <Github className="h-5 w-5" />
@@ -62,14 +62,14 @@ export function Footer() {
                 href="https://www.linkedin.com/in/aswitha-masineni"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-3 bg-gray-800 rounded-lg hover:bg-[#2563EB] transition-colors"
+                className="p-3 bg-[#2B1933] rounded-lg hover:bg-[#EC4899] transition-colors"
                 aria-label="LinkedIn"
               >
                 <Linkedin className="h-5 w-5" />
               </a>
               <a
                 href="mailto:aswithamasineni25@gmail.com"
-                className="p-3 bg-gray-800 rounded-lg hover:bg-[#2563EB] transition-colors"
+                className="p-3 bg-[#2B1933] rounded-lg hover:bg-[#EC4899] transition-colors"
                 aria-label="Email"
               >
                 <Mail className="h-5 w-5" />

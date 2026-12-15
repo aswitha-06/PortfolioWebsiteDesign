@@ -7,29 +7,29 @@ export function Hobbies() {
       name: "Reading Stories",
       icon: BookOpen,
       description: "Exploring different genres and narratives",
-      color: "bg-purple-100",
-      iconColor: "text-purple-600",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
     {
       name: "Cooking",
       icon: ChefHat,
       description: "Experimenting with recipes and flavors",
-      color: "bg-orange-100",
-      iconColor: "text-orange-600",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
     {
       name: "Playing Badminton",
       icon: Activity,
       description: "Staying active and competitive",
-      color: "bg-green-100",
-      iconColor: "text-green-600",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
     {
       name: "Listening Music",
       icon: Music,
       description: "Enjoying various music genres",
-      color: "bg-blue-100",
-      iconColor: "text-blue-600",
+      color: "bg-[#EC4899]/10",
+      iconColor: "text-[#EC4899]",
     },
   ];
 
@@ -41,7 +41,7 @@ export function Hobbies() {
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
             Hobbies & Interests
           </h2>
-          <div className="w-20 h-1 bg-[#2563EB] mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-[#EC4899] mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Beyond coding, I enjoy various activities that keep me balanced and creative
           </p>

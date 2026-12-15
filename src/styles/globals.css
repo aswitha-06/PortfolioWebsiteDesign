@@ -4,98 +4,98 @@ html {
 
 body {
   margin: 0;
-  background: #07111f;
-  color: #e2e8f0;
+  background: #1e1025;
+  color: #f8f5fa;
   font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: rgba(59, 130, 246, 0.35);
+  background: rgba(236, 72, 153, 0.35);
   color: #ffffff;
 }
 
 .portfolio-shell {
   background:
-    radial-gradient(circle at 15% 8%, rgba(37, 99, 235, 0.11), transparent 24rem),
-    #07111f;
-  color: #e2e8f0;
+    radial-gradient(circle at 15% 8%, rgba(236, 72, 153, 0.1), transparent 24rem),
+    #1e1025;
+  color: #f8f5fa;
 }
 
 .portfolio-shell main > section {
   position: relative;
   overflow: hidden;
-  background: #07111f !important;
-  border-top: 1px solid rgba(148, 163, 184, 0.08);
+  background: #1e1025 !important;
+  border-top: 1px solid #49334f;
 }
 
 .portfolio-shell main > section:nth-child(even) {
-  background: #0a1626 !important;
+  background: #2b1933 !important;
 }
 
 .portfolio-shell [data-slot="card"] {
-  border: 1px solid rgba(96, 165, 250, 0.14) !important;
-  background: #0f1d30 !important;
+  border: 1px solid #49334f !important;
+  background: #2b1933 !important;
   background-image: none !important;
   box-shadow: 0 18px 55px rgba(0, 0, 0, 0.18) !important;
 }
 
 .portfolio-shell [data-slot="card"]:hover {
-  border-color: rgba(96, 165, 250, 0.32) !important;
+  border-color: rgba(249, 168, 212, 0.45) !important;
   box-shadow: 0 22px 65px rgba(0, 0, 0, 0.28) !important;
 }
 
 .portfolio-shell .bg-white,
 .portfolio-shell .bg-gray-50,
 .portfolio-shell .bg-gray-100 {
-  background-color: #101f33 !important;
+  background-color: #2b1933 !important;
 }
 
 .portfolio-shell .text-gray-900 {
-  color: #f8fafc !important;
+  color: #f8f5fa !important;
 }
 
 .portfolio-shell .text-gray-700 {
-  color: #cbd5e1 !important;
+  color: #ddd2e0 !important;
 }
 
 .portfolio-shell .text-gray-600 {
-  color: #94a3b8 !important;
+  color: #c4b5c9 !important;
 }
 
 .portfolio-shell .text-gray-500,
 .portfolio-shell .text-gray-400 {
-  color: #8291a7 !important;
+  color: #a996af !important;
 }
 
 .portfolio-shell input,
 .portfolio-shell textarea {
-  border-color: #2a3a51 !important;
-  background: #0a1626 !important;
-  color: #f8fafc !important;
+  border-color: #49334f !important;
+  background: #2b1933 !important;
+  color: #f8f5fa !important;
 }
 
 .portfolio-shell input::placeholder,
 .portfolio-shell textarea::placeholder {
-  color: #64748b;
+  color: #9f8ba7;
 }
 
 .portfolio-shell .border-t {
-  border-color: rgba(148, 163, 184, 0.16) !important;
+  border-color: #49334f !important;
 }
 
 .section-kicker {
-  color: #60a5fa;
+  color: #f9a8d4;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
 }
 
-.blue-grid {
+.accent-grid {
   background-image:
-    linear-gradient(rgba(96, 165, 250, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(96, 165, 250, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(249, 168, 212, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(249, 168, 212, 0.04) 1px, transparent 1px);
   background-size: 36px 36px;
   mask-image: linear-gradient(to bottom, black, transparent 80%);
 }
